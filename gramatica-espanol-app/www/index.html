@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Gramática Española (B1–C2)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Gramática Española</h1>
+      <p class="subtitle">Nivel intermedio a avanzado (B1–C2)</p>
+    </div>
+    <span id="scoreBadge" class="badge">0/0</span>
+  </header>
+
+  <section class="controls">
+    <input id="searchInput" type="search" placeholder="Buscar tema (subjuntivo, dequeísmo, ser/estar...)" />
+    <div class="filters" id="levelFilters">
+      <button data-level="ALL" class="active">Todos</button>
+      <button data-level="B1">B1</button>
+      <button data-level="B2">B2</button>
+      <button data-level="C1-C2">C1–C2</button>
+    </div>
+  </section>
+
+  <main id="topicsList" class="topics"></main>
+
+  <dialog id="quizDialog" class="quiz-dialog">
+    <form method="dialog" class="quiz-card">
+      <h2 id="quizTitle">Práctica</h2>
+      <p id="quizPrompt"></p>
+      <div id="quizOptions" class="options"></div>
+      <p id="quizFeedback" class="feedback"></p>
+      <menu class="dialog-actions">
+        <button id="closeQuizBtn" type="button">Cerrar</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

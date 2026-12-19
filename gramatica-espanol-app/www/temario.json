@@ -1,0 +1,287 @@
+[
+  {
+    "id": "subj-imperfecto",
+    "level": "B1",
+    "title": "Pretérito imperfecto de subjuntivo",
+    "rule": "Expresa hipótesis, cortesía, deseos poco probables o subordinación en pasado (-ra / -se).",
+    "examples": [
+      "Si tuviera más tiempo, revisaría el corpus completo.",
+      "Quisiera pedirle una aclaración sobre la norma."
+    ],
+    "quiz": {
+      "prompt": "Completa: \"Ojalá ___ más claridad en el enunciado.\"",
+      "options": [
+        "hubiera",
+        "haya",
+        "habrá"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "por-para-matices",
+    "level": "B1",
+    "title": "Por y para: matices argumentativos",
+    "rule": "Para orienta hacia meta, destinatario o plazo; por señala causa, medio, intercambio o agente en pasivas.",
+    "examples": [
+      "El informe fue redactado por el comité académico.",
+      "Para mañana debe estar lista la síntesis."
+    ],
+    "quiz": {
+      "prompt": "Elige la opción correcta: \"Lo dijo ___ provocar, no ___ ofender.\"",
+      "options": [
+        "para / por",
+        "por / para",
+        "por / por"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "ser-estar-adjetivos",
+    "level": "B1",
+    "title": "Ser y estar con cambio de significado",
+    "rule": "Muchos adjetivos alteran su valor semántico según el verbo copulativo: ser define rasgos inherentes y estar expresa estados o valoraciones circunstanciales.",
+    "examples": [
+      "Es una persona muy lista (inteligente) / Está lista para salir (preparada).",
+      "La fruta está verde (inmadura) / La pared es verde (color)."
+    ],
+    "quiz": {
+      "prompt": "¿Cuál oración indica que alguien es aburrido por carácter?",
+      "options": [
+        "Hoy está aburrido.",
+        "Es muy aburrido.",
+        "Se puso aburrido."
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "estilo-indirecto",
+    "level": "B1",
+    "title": "Estilo indirecto y correlación temporal",
+    "rule": "Al reproducir un discurso en pasado, los tiempos del verbo subordinado suelen retroceder: presente → imperfecto, perfecto → pluscuamperfecto, futuro → condicional.",
+    "examples": [
+      "\"Vendré mañana\" → Dijo que vendría al día siguiente.",
+      "\"No lo he visto\" → Afirmó que no lo había visto."
+    ],
+    "quiz": {
+      "prompt": "Pasa a estilo indirecto: \"Ella dijo: 'Estoy estudiando'\".",
+      "options": [
+        "Ella dijo que estaba estudiando.",
+        "Ella dijo que está estudiaría.",
+        "Ella dijo que estuvo estudiado."
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "pronombres-od-oi",
+    "level": "B1",
+    "title": "Duplicación y orden de pronombres átonos",
+    "rule": "El pronombre de OI antecede al de OD; si ambos son de tercera persona, el OI (le/les) se convierte en 'se'.",
+    "examples": [
+      "Se lo entregué ayer mismo (a él / ella).",
+      "A los estudiantes les pareció útil la guía."
+    ],
+    "quiz": {
+      "prompt": "Sustituye los complementos en: \"Di el libro a Marta\".",
+      "options": [
+        "Le lo di.",
+        "Se lo di.",
+        "La lo di."
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "perifrasis-aspectuales",
+    "level": "B2",
+    "title": "Perífrasis verbales aspectuales",
+    "rule": "Combinan auxiliar + verboide para marcar inicio (ponerse a), proceso (llevar + gerundio) o resultado (dejar dicho).",
+    "examples": [
+      "Lleva tres años investigando la narrativa andina.",
+      "Dio por concluida la sesión plenaria."
+    ],
+    "quiz": {
+      "prompt": "¿Qué perífrasis indica acumulación hasta el presente?",
+      "options": [
+        "Llevar + gerundio",
+        "Ir a + infinitivo",
+        "Volver a + infinitivo"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "queismo-dequeismo",
+    "level": "B2",
+    "title": "Queísmo, dequeísmo y régimen preposicional",
+    "rule": "Verifica si el verbo o sustantivo exige preposición antes de 'que' (darse cuenta de que vs. *darse cuenta que; alegrar que vs. *alegrar de que).",
+    "examples": [
+      "Me alegra que hayas venido (sin 'de').",
+      "Estoy seguro de que aprobarán la evaluación."
+    ],
+    "quiz": {
+      "prompt": "Identifica la forma normativa:",
+      "options": [
+        "Me preocupa de que llueva.",
+        "Me preocupa que llueva.",
+        "Me cabe la duda que venga."
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "oraciones-relativo",
+    "level": "B2",
+    "title": "Oraciones de relativo y uso de 'cuyo'",
+    "rule": "Las especificativas restringen al antecedente sin comas; las explicativas añaden información entre comas. 'Cuyo' expresa posesión y concuerda con lo poseído.",
+    "examples": [
+      "El autor, cuya obra ganó el premio, dará una charla.",
+      "Los textos que leímos ayer eran ensayos."
+    ],
+    "quiz": {
+      "prompt": "Completa: \"La novela ___ capítulos analizamos es clásica.\"",
+      "options": [
+        "cuya",
+        "cuyos",
+        "que sus"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "voz-pasiva-se",
+    "level": "B2",
+    "title": "Pasiva refleja frente a impersonal con 'se'",
+    "rule": "La pasiva refleja lleva sujeto paciente que concuerda con el verbo (se venden libros). La impersonal siempre va en singular y no tiene sujeto (se vive bien).",
+    "examples": [
+      "Se publicaron los resultados (pasiva refleja).",
+      "Se entrevistó a los candidatos (impersonal)."
+    ],
+    "quiz": {
+      "prompt": "Elige la oración correcta según la norma:",
+      "options": [
+        "Se alquilan departamentos.",
+        "Se busca a unos testigos.",
+        "Ambas son correctas."
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": "condicionales-mixtas",
+    "level": "B2",
+    "title": "Condicionales irreales y mixtas",
+    "rule": "Permiten vincular una condición en pasado (pluscuamperfecto de subjuntivo) con un efecto en el presente (condicional simple).",
+    "examples": [
+      "Si hubiera estudiado más ayer, hoy estaría tranquilo.",
+      "De haberlo sabido, no habría aceptado."
+    ],
+    "quiz": {
+      "prompt": "Completa: \"Si ___ el aviso, ahora no tendríamos este problema.\"",
+      "options": [
+        "hubiéramos leído",
+        "leemos",
+        "leeríamos"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": "subjuntivo-epistemico",
+    "level": "C1-C2",
+    "title": "Modo en estructuras concesivas y epistémicas",
+    "rule": "Aunque + indicativo presupone el hecho como conocido o real; aunque + subjuntivo lo presenta como hipotético o irrelevante.",
+    "examples": [
+      "Aunque llueve a cántaros, saldremos (llueve de hecho).",
+      "Aunque llueva a cántaros, saldremos (posibilidad)."
+    ],
+    "quiz": {
+      "prompt": "Si el hablante NO da por seguro el dato, prefiere:",
+      "options": [
+        "Indicativo",
+        "Subjuntivo",
+        "Imperativo"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "conectores-discursivos",
+    "level": "C1-C2",
+    "title": "Marcadores y conectores argumentativos",
+    "rule": "Estructuran la cohesión en textos académicos: contraargumentativos (sin embargo, si bien), consecutivos (por consiguiente) y reformuladores (es decir, en otros términos).",
+    "examples": [
+      "Si bien el estudio es preliminar, aporta hallazgos sólidos.",
+      "No hubo consenso; por consiguiente, se pospuso la votación."
+    ],
+    "quiz": {
+      "prompt": "¿Qué conector introduce un matiz concesivo en registro formal?",
+      "options": [
+        "Por lo tanto",
+        "Si bien",
+        "A saber"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "leismo-laismo-loismo",
+    "level": "C1-C2",
+    "title": "Leísmo, laísmo y loísmo",
+    "rule": "La norma académica solo tolera el leísmo de persona masculina singular (le vi). El laísmo (*la dije) y el loísmo (*lo di un libro) se consideran incorrectos.",
+    "examples": [
+      "A María la saludé en el pasillo (OD femenino).",
+      "A María le entregué el dossier (OI femenino)."
+    ],
+    "quiz": {
+      "prompt": "Señala la opción normativa:",
+      "options": [
+        "La escribí una carta ayer.",
+        "Le escribí una carta ayer.",
+        "Lo di la mano al entrar."
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "gerundio-posterioridad",
+    "level": "C1-C2",
+    "title": "Usos normativos del gerundio",
+    "rule": "El gerundio expresa anterioridad o simultaneidad respecto al verbo principal. Debe evitarse el gerundio de posterioridad y el adjetival (*caja conteniendo).",
+    "examples": [
+      "Salió corriendo del aula (simultáneo).",
+      "Se aprobó la ley que regula el sector (no: *regulando)."
+    ],
+    "quiz": {
+      "prompt": "¿Cuál oración evita el uso incorrecto del gerundio?",
+      "options": [
+        "Llegó temprano, saliendo una hora después.",
+        "Entró sonriendo a la sala.",
+        "Se halló un cofre conteniendo monedas."
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": "futuro-subjuntivo-arcaismos",
+    "level": "C1-C2",
+    "title": "Futuro de subjuntivo y fórmulas jurídicas",
+    "rule": "En el español actual, el futuro de subjuntivo (fuere, hubiere) queda restringido a textos legales, refranes y fórmulas fijas.",
+    "examples": [
+      "Allí donde fuere necesario, se aplicará el reglamento.",
+      "Adonde fueres, haz lo que vieres."
+    ],
+    "quiz": {
+      "prompt": "En español actual, \"donde fuere\" se emplea sobre todo en:",
+      "options": [
+        "Conversación coloquial",
+        "Textos legales o fórmulas fijas",
+        "Interjecciones"
+      ],
+      "answer": 1
+    }
+  }
+]
